@@ -34,5 +34,5 @@ Ensure you have Python 3.x and MySQL Server installed and running on your local 
 
 ### 2. Clone the Repository
 ```bash
-git clone [https://github.com/YourUsername/Weather-ETL-Pipeline.git](https://github.com/YourUsername/Weather-ETL-Pipeline.git)
+git clone [https://github.com/VINAMRA16/Weather-ETL-Pipeline.git](https://github.com/VINAMRA16/Weather-ETL-Pipeline.git)
 cd Weather-ETL-Pipeline
